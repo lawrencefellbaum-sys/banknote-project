@@ -1,0 +1,15 @@
+true,pred,count,note
+KZT_1,KZT_2,27,
+KZT_1,BDT_5,9,cross-currency
+KZT_1,BDT_20,6,cross-currency
+KZT_1,BDT_50,5,cross-currency
+KZT_1,BDT_500,5,cross-currency
+KZT_1,BDT_1000,4,cross-currency
+KZT_1,BDT_2,3,cross-currency
+KZT_1,BDT_10,3,cross-currency
+BDT_100,BDT_50,2,
+KZT_1,BDT_200,2,cross-currency
+KZT_1,BDT_100,1,cross-currency
+BDT_500,BDT_20,1,COSTLY
+BDT_500,BDT_100,1,COSTLY
+BDT_100,BDT_20,1,COSTLY

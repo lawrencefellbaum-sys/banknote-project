@@ -1,0 +1,10 @@
+,accuracy,accuracy,macro_f1,macro_f1
+split,test,val,test,val
+model,,,,
+mobilenet_finetuned,0.9086,0.927,0.8523,0.88
+mobilenet_frozen,0.9491,0.9509,0.8302,0.8456
+logreg_all,0.8303,0.842,0.5151,0.5515
+logreg_colorhist,0.7533,0.7902,0.4097,0.5045
+logreg_hog,0.7415,0.7477,0.2786,0.3016
+logreg_pixels,0.6893,0.6826,0.267,0.2646
+majority,0.7533,0.753,0.0781,0.0781
